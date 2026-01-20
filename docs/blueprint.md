@@ -1,4 +1,4 @@
-# **App Name**: MADJO
+# **App Name** : MADJO
 
 ## Core Features:
 

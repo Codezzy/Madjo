@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   description: 'High-end music services for teaching, sales, and consulting.',
 };
 
+
 export default function RootLayout({
   children,
 }: Readonly<{

@@ -47,7 +47,7 @@ export default function Home() {
       role: "Co-Founder & Master Luthier",
       bio: "With over 30 years of experience, Jane is the heart of our instrument sales. Her keen eye for quality and deep knowledge of luthiery ensures every instrument we sell is a masterpiece.",
       image: PlaceHolderImages.find(p => p.id === "founder-1"),
-    },
+    }, 
     {
       name: "John Smith",
       role: "Co-Founder & Head of Education",
