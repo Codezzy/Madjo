@@ -23,10 +23,10 @@ export default function Header() {
 
   return (
     <header className="px-4 lg:px-6 h-16 flex items-center fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm shadow-sm">
-      <Link href="#home" className="flex items-center justify-center" aria-label="Aether Audio Home">
+      <Link href="#home" className="flex items-center justify-center" aria-label="MADJO Home">
         <Music2 className="h-6 w-6 text-primary" />
-        <span className="sr-only">Aether Audio</span>
-        <span className="ml-2 font-headline text-xl font-bold">Aether Audio</span>
+        <span className="sr-only">MADJO</span>
+        <span className="ml-2 font-headline text-xl font-bold">MADJO</span>
       </Link>
       <nav className="ml-auto hidden gap-4 sm:gap-6 lg:flex">
         {navLinks.map((link) => (
@@ -56,7 +56,7 @@ export default function Header() {
                   onClick={() => setIsSheetOpen(false)}
                 >
                   <Music2 className="h-6 w-6" />
-                  <span className="font-headline">Aether Audio</span>
+                  <span className="font-headline">MADJO</span>
                 </Link>
                 {navLinks.map((link) => (
                   <Link

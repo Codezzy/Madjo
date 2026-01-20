@@ -58,13 +58,13 @@ export default function Home() {
 
   const testimonials = [
     {
-      quote: "The personalized attention and expert guidance I received at Aether Audio transformed my playing. I've never felt more confident on stage.",
+      quote: "The personalized attention and expert guidance I received at MADJO transformed my playing. I've never felt more confident on stage.",
       author: "Alex Rivera",
       role: "Guitar Student",
       rating: 5,
     },
     {
-      quote: "Finding the perfect vintage bass was a journey, and the team at Aether Audio was with me every step of the way. Their collection is unmatched.",
+      quote: "Finding the perfect vintage bass was a journey, and the team at MADJO was with me every step of the way. Their collection is unmatched.",
       author: "Samantha Bee",
       role: "Professional Bassist",
       rating: 5,
@@ -76,7 +76,7 @@ export default function Home() {
       rating: 5,
     },
     {
-      quote: "Aether Audio is more than a shop; it's a community. The workshops are fantastic, and I've met so many fellow musicians here.",
+      quote: "MADJO is more than a shop; it's a community. The workshops are fantastic, and I've met so many fellow musicians here.",
       author: "Jessica Wang",
       role: "Vocal Student",
       rating: 5,
@@ -104,7 +104,7 @@ export default function Home() {
             <div className="flex flex-col items-center space-y-6 text-center">
               <div className="space-y-4">
                  <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl drop-shadow-lg">
-                  Aether Audio
+                  MADJO
                 </h1>
                 <p className="mx-auto max-w-[700px] text-gray-200 md:text-xl drop-shadow-md">
                   Crafting a world of sound through teaching, sales, and expert consultation.
@@ -123,9 +123,9 @@ export default function Home() {
             <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-24">
               <div className="flex flex-col justify-center space-y-4">
                 <div className="space-y-2">
-                  <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">About Aether Audio</h2>
+                  <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">About MADJO</h2>
                   <p className="max-w-[600px] text-muted-foreground md:text-lg">
-                    Founded on a passion for pure sound and musical craftsmanship, Aether Audio has been a cornerstone of the music community for over two decades. Our mission is to empower artists and enthusiasts alike by providing unparalleled services and a curated selection of the finest instruments. We believe in nurturing talent and fostering a lifelong love for music.
+                    Founded on a passion for pure sound and musical craftsmanship, MADJO has been a cornerstone of the music community for over two decades. Our mission is to empower artists and enthusiasts alike by providing unparalleled services and a curated selection of the finest instruments. We believe in nurturing talent and fostering a lifelong love for music.
                   </p>
                 </div>
               </div>
@@ -203,7 +203,7 @@ export default function Home() {
               <div className="space-y-2">
                 <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">What Our Clients Say</h2>
                 <p className="max-w-[900px] text-muted-foreground md:text-xl">
-                  Hear from the musicians, students, and creators who trust Aether Audio.
+                  Hear from the musicians, students, and creators who trust MADJO.
                 </p>
               </div>
             </div>
@@ -261,7 +261,7 @@ export default function Home() {
       <footer className="flex flex-col gap-2 sm:flex-row py-6 w-full shrink-0 items-center px-4 md:px-6 border-t">
         <div className="flex items-center gap-2">
           <Music2 className="h-6 w-6" />
-          <p className="text-xs text-muted-foreground">&copy; {new Date().getFullYear()} Aether Audio. All rights reserved.</p>
+          <p className="text-xs text-muted-foreground">&copy; {new Date().getFullYear()} MADJO. All rights reserved.</p>
         </div>
         <nav className="sm:ml-auto flex gap-4 sm:gap-6">
           <a href="#about" className="text-xs hover:underline underline-offset-4 text-muted-foreground">About</a>

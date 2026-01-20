@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Aether Audio',
+  title: 'MADJO',
   description: 'High-end music services for teaching, sales, and consulting.',
 };
 

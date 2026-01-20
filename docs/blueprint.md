@@ -1,4 +1,4 @@
-# **App Name**: Aether Audio
+# **App Name**: MADJO
 
 ## Core Features:
 
