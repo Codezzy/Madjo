@@ -1,0 +1,44 @@
+[
+  {
+    "id": "hero-1",
+    "description": "A close-up shot of a person playing an electric guitar, with warm stage lighting.",
+    "imageUrl": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?q=80&w=1600&h=900&auto=format&fit=crop",
+    "imageHint": "electric guitar"
+  },
+  {
+    "id": "about-us-1",
+    "description": "An elegant music studio with various instruments.",
+    "imageUrl": "https://images.unsplash.com/photo-1601856254555-a9c0ebef8af3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtdXNpYyUyMHN0dWRpb3xlbnwwfHx8fDE3Njg4MjgzNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageHint": "music studio"
+  },
+  {
+    "id": "service-teaching-1",
+    "description": "A close-up of a person teaching piano.",
+    "imageUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtdXNpYyUyMGxlc3NvbnxlbnwwfHx8fDE3Njg4MzYzNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageHint": "music lesson"
+  },
+  {
+    "id": "service-selling-1",
+    "description": "A wall of high-end acoustic and electric guitars in a shop.",
+    "imageUrl": "https://images.unsplash.com/photo-1519508234439-4f23643125c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxndWl0YXIlMjBzaG9wfGVufDB8fHx8MTc2ODgzNjM1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageHint": "guitar shop"
+  },
+  {
+    "id": "service-consulting-1",
+    "description": "A professional audio mixing console with sliders and knobs.",
+    "imageUrl": "https://images.unsplash.com/photo-1630965764686-159c575031b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhdWRpbyUyMG1peGluZ3xlbnwwfHx8fDE3Njg4MzYzNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageHint": "audio mixing"
+  },
+  {
+    "id": "founder-1",
+    "description": "Portrait of founder Jane Doe.",
+    "imageUrl": "https://images.unsplash.com/photo-1761735368928-4df446627591?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmb3VuZGVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY4ODM2NTg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageHint": "founder portrait"
+  },
+  {
+    "id": "founder-2",
+    "description": "Portrait of founder John Smith.",
+    "imageUrl": "https://images.unsplash.com/photo-1758691737587-7630b4d31d16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmb3VuZGVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY4ODM2NTg2fDA&ixlib.rb-4.1.0&q=80&w=1080",
+    "imageHint": "founder portrait"
+  }
+]
