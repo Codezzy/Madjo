@@ -32,13 +32,13 @@
   {
     "id": "founder-1",
     "description": "Portrait of founder Jane Doe.",
-    "imageUrl": "https://images.unsplash.com/photo-1761735368928-4df446627591?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmb3VuZGVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY4ODM2NTg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageUrl": "",
     "imageHint": "founder portrait"
   },
   {
     "id": "founder-2",
     "description": "Portrait of founder John Smith.",
-    "imageUrl": "https://images.unsplash.com/photo-1758691737587-7630b4d31d16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmb3VuZGVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY4ODM2NTg2fDA&ixlib.rb-4.1.0&q=80&w=1080",
+    "imageUrl": "",
     "imageHint": "founder portrait"
   }
 ]

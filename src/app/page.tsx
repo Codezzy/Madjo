@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { BookOpen, Guitar, SlidersHorizontal, Music2, Star } from "lucide-react";
+import { BookOpen, Guitar, SlidersHorizontal, Star, LibraryIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ContactForm } from "@/components/contact-form";
@@ -23,7 +23,7 @@ export default function Home() {
   const services = [
     {
       icon: <BookOpen className="h-10 w-10 text-accent" />,
-      title: "Expert Music Tuition",
+      title: "Expert Music Classes",
       description: "Personalized lessons from industry professionals in a variety of instruments and music theory.",
       image: teachingImage,
     },
@@ -34,8 +34,14 @@ export default function Home() {
       image: sellingImage,
     },
     {
+      icon: <LibraryIcon className="h-10 w-10 text-accent" />,
+      title: "Jazz Music Library / Audio",
+      description: "A curated library of Jazz recordings and audio resources to explore, study, and inspire your playing.",
+      image: consultingImage,
+    },
+    {
       icon: <SlidersHorizontal className="h-10 w-10 text-accent" />,
-      title: "Audio Consulting Services",
+      title: "Music Consulting Services",
       description: "Professional advice on studio setup, acoustics, recording techniques, and production.",
       image: consultingImage,
     },
@@ -43,15 +49,15 @@ export default function Home() {
 
   const founders = [
     {
-      name: "Jane Doe",
-      role: "Co-Founder & Master Luthier",
-      bio: "With over 30 years of experience, Jane is the heart of our instrument sales. Her keen eye for quality and deep knowledge of luthiery ensures every instrument we sell is a masterpiece.",
+      name: "Melvin Ranjan",
+      role: "Co-Founder",
+      bio: "",
       image: PlaceHolderImages.find(p => p.id === "founder-1"),
     }, 
     {
-      name: "John Smith",
-      role: "Co-Founder & Head of Education",
-      bio: "A virtuoso guitarist and passionate educator, John developed our teaching curriculum. He believes that music education should be accessible and inspiring for everyone.",
+      name: "Prassannaa Sukumar",
+      role: "Co-Founder",
+      bio: "",
       image: PlaceHolderImages.find(p => p.id === "founder-2"),
     },
   ];
@@ -151,7 +157,7 @@ export default function Home() {
                     {founder.image && (
                       <div className="relative h-48 w-48 mb-4 overflow-hidden rounded-full shadow-lg">
                         <Image
-                          src={founder.image.imageUrl}
+                          src= {founder.image.imageUrl}
                           alt={`Portrait of ${founder.name}`}
                           data-ai-hint={founder.image.imageHint}
                           fill
@@ -260,7 +266,7 @@ export default function Home() {
 
       <footer className="flex flex-col gap-2 sm:flex-row py-6 w-full shrink-0 items-center px-4 md:px-6 border-t">
         <div className="flex items-center gap-2">
-          <Music2 className="h-6 w-6" />
+          <Image src="/images/logo.png" width={150} height={150} alt="MADJO Logo" className="rounded-sm"/>
           <p className="text-xs text-muted-foreground">&copy; {new Date().getFullYear()} MADJO. All rights reserved.</p>
         </div>
         <nav className="sm:ml-auto flex gap-4 sm:gap-6">

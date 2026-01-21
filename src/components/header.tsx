@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { Music2, Menu } from "lucide-react";
+import Image from "next/image";
+import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetTrigger, SheetContent } from "@/components/ui/sheet";
 import { useState, useEffect } from "react";
@@ -24,9 +25,9 @@ export default function Header() {
   return (
     <header className="px-4 lg:px-6 h-16 flex items-center fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm shadow-sm">
       <Link href="#home" className="flex items-center justify-center" aria-label="MADJO Home">
-        <Music2 className="h-6 w-6 text-primary" />
-        <span className="sr-only">MADJO</span>
-        <span className="ml-2 font-headline text-xl font-bold">MADJO</span>
+        <Image src="/images/logo.png" width={150} height={150} alt="MADJO Logo" className="rounded-sm"/>
+        {/* <span className="sr-only">MADJO</span>
+        <span className="ml-2 font-headline text-xl font-bold">MADJO</span> */}
       </Link>
       <nav className="ml-auto hidden gap-4 sm:gap-6 lg:flex">
         {navLinks.map((link) => (
@@ -55,8 +56,8 @@ export default function Header() {
                   className="flex items-center gap-2 text-lg font-semibold"
                   onClick={() => setIsSheetOpen(false)}
                 >
-                  <Music2 className="h-6 w-6" />
-                  <span className="font-headline">MADJO</span>
+                  <Image src="/images/logo.png" width={150} height={150} alt="MADJO Logo" className="rounded-sm"/>
+                  {/* <span className="font-headline">MADJO</span> */}
                 </Link>
                 {navLinks.map((link) => (
                   <Link
