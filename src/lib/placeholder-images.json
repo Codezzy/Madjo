@@ -7,13 +7,13 @@
   },
   {
     "id": "about-us-1",
-    "description": "An elegant music studio with various instruments.",
-    "imageUrl": "https://images.unsplash.com/photo-1601856254555-a9c0ebef8af3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtdXNpYyUyMHN0dWRpb3xlbnwwfHx8fDE3Njg4MjgzNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "description": "A warmly lit music studio with a microphone, keyboard and drum kit.",
+    "imageUrl": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?q=80&w=1600&auto=format&fit=crop",
     "imageHint": "music studio"
   },
   {
     "id": "service-teaching-1",
-    "description": "A close-up of a person teaching piano.",
+    "description": "Acoustic guitars, a keyboard and a microphone in a sunlit practice room.",
     "imageUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtdXNpYyUyMGxlc3NvbnxlbnwwfHx8fDE3Njg4MzYzNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "imageHint": "music lesson"
   },
@@ -24,6 +24,12 @@
     "imageHint": "guitar shop"
   },
   {
+    "id": "service-library-1",
+    "description": "Crates of vinyl records in a music library.",
+    "imageUrl": "https://images.unsplash.com/photo-1461360228754-6e81c478b882?q=80&w=1600&auto=format&fit=crop",
+    "imageHint": "vinyl records"
+  },
+  {
     "id": "service-consulting-1",
     "description": "A professional audio mixing console with sliders and knobs.",
     "imageUrl": "https://images.unsplash.com/photo-1630965764686-159c575031b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhdWRpbyUyMG1peGluZ3xlbnwwfHx8fDE3Njg4MzYzNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -31,14 +37,20 @@
   },
   {
     "id": "founder-1",
-    "description": "Portrait of founder Jane Doe.",
+    "description": "Portrait of Melvin Ranjan.",
     "imageUrl": "",
     "imageHint": "founder portrait"
   },
   {
     "id": "founder-2",
-    "description": "Portrait of founder John Smith.",
+    "description": "Portrait of Prassannaa Sukumar.",
     "imageUrl": "",
     "imageHint": "founder portrait"
+  },
+  {
+    "id": "contact-1",
+    "description": "A musician playing trumpet on a dark stage.",
+    "imageUrl": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?q=80&w=1600&auto=format&fit=crop",
+    "imageHint": "jazz trumpet"
   }
 ]

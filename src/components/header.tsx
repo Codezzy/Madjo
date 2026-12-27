@@ -4,75 +4,82 @@ import Link from "next/link";
 import Image from "next/image";
 import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetTrigger, SheetContent } from "@/components/ui/sheet";
+import {
+  Sheet,
+  SheetContent,
+  SheetDescription,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet";
+import { cn } from "@/lib/utils";
 import { useState, useEffect } from "react";
 
 const navLinks = [
   { href: "#about", label: "About" },
   { href: "#services", label: "Services" },
-  { href: "#testimonials", label: "Testimonials" },
-  { href: "#contact", label: "Contact" },
+  { href: "#lessons", label: "Lessons" },
 ];
 
 export default function Header() {
   const [isSheetOpen, setIsSheetOpen] = useState(false);
-  const [isMounted, setIsMounted] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
-    setIsMounted(true);
+    const onScroll = () => setIsScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   return (
-    <header className="px-4 lg:px-6 h-16 flex items-center fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm shadow-sm">
-      <Link href="#home" className="flex items-center justify-center" aria-label="MADJO Home">
-        <Image src="/images/logo.png" width={150} height={150} alt="MADJO Logo" className="rounded-sm"/>
-        {/* <span className="sr-only">MADJO</span>
-        <span className="ml-2 font-headline text-xl font-bold">MADJO</span> */}
-      </Link>
-      <nav className="ml-auto hidden gap-4 sm:gap-6 lg:flex">
-        {navLinks.map((link) => (
-          <Link
-            key={link.href}
-            href={link.href}
-            className="text-sm font-medium hover:underline underline-offset-4"
-          >
-            {link.label}
-          </Link>
-        ))}
-      </nav>
-      <div className="ml-auto lg:hidden">
-        {isMounted && (
-          <Sheet open={isSheetOpen} onOpenChange={setIsSheetOpen}>
-            <SheetTrigger asChild>
-              <Button variant="outline" size="icon">
-                <Menu className="h-6 w-6" />
-                <span className="sr-only">Open navigation menu</span>
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right">
-              <nav className="grid gap-6 text-lg font-medium mt-10">
+    <header
+      className={cn(
+        "on-dark fixed inset-x-0 top-0 z-50 border-b text-foreground transition-colors duration-300",
+        isScrolled ? "border-border bg-background" : "border-transparent"
+      )}
+    >
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-10">
+        <Link href="#home" aria-label="MADJO home">
+          <Image src="/images/logo-light.png" width={297} height={84} alt="MADJO, The Music Nexus" className="h-auto w-[150px]" priority />
+        </Link>
+        <nav aria-label="Main" className="hidden items-center gap-9 lg:flex">
+          {navLinks.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              className="text-base underline-offset-8 transition-colors hover:text-accent hover:underline"
+            >
+              {link.label}
+            </Link>
+          ))}
+          <Button asChild className="h-11 px-6 text-base font-bold">
+            <Link href="#contact">Get in Touch</Link>
+          </Button>
+        </nav>
+        <Sheet open={isSheetOpen} onOpenChange={setIsSheetOpen}>
+          <SheetTrigger asChild>
+            <Button variant="ghost" size="icon" className="h-11 w-11 lg:hidden [&_svg]:size-6">
+              <Menu />
+              <span className="sr-only">Open navigation menu</span>
+            </Button>
+          </SheetTrigger>
+          <SheetContent side="right" className="on-dark border-border text-foreground">
+            <SheetTitle className="sr-only">Menu</SheetTitle>
+            <SheetDescription className="sr-only">Jump to a section of the page</SheetDescription>
+            <nav aria-label="Mobile" className="mt-12 flex flex-col">
+              {[...navLinks, { href: "#contact", label: "Contact" }].map((link) => (
                 <Link
-                  href="#home"
-                  className="flex items-center gap-2 text-lg font-semibold"
+                  key={link.href}
+                  href={link.href}
+                  className="border-b border-border py-5 font-headline text-2xl transition-colors hover:text-accent"
                   onClick={() => setIsSheetOpen(false)}
                 >
-                  <Image src="/images/logo.png" width={150} height={150} alt="MADJO Logo" className="rounded-sm"/>
-                  {/* <span className="font-headline">MADJO</span> */}
+                  {link.label}
                 </Link>
-                {navLinks.map((link) => (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    className="text-muted-foreground hover:text-foreground"
-                    onClick={() => setIsSheetOpen(false)}
-                  >
-                    {link.label}
-                  </Link>
-                ))}
-              </nav>
-            </SheetContent>
-          </Sheet>
-        )}
+              ))}
+            </nav>
+          </SheetContent>
+        </Sheet>
       </div>
     </header>
   );
